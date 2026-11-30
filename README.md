@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**91 active deals** of 92 listed
+**88 active deals** of 92 listed
 
-_Last updated: Nov 24, 2026 11:31 PST_
+_Last updated: Nov 30, 2026 13:28 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -123,14 +123,14 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Creality](https://store.creality.com/pages/sale) | Discount varies daily, see site | — | Nov 29 | 3D printers and accessories. |
-| [RobotShop](https://www.robotshop.com/collections/on-sale) ✨ | Discount varies daily, see site | — | Nov 29 | Robotics and electronics parts, kits and tools. |
 | [Arduino](https://store-usa.arduino.cc/collections/black-friday) ✨ | Discount varies daily, see site | — | Nov 30 |  |
 | [Prusa](https://www.prusa3d.com/p/black-friday-2026/) | Up to $960 in free gifts with printers, up to 40% off Prusament | — | Nov 30 (11:59 PM PST) | Extras rather than price cuts. Free shipping over $200. |
 | [Seeed Studio](https://www.seeedstudio.com/) | $20 off every $200 on 500+ selected products | — | Nov 30 | XIAO boards, Meshtastic/LoRa, Home Assistant kits. |
 | [SparkFun](https://www.sparkfun.com/november_deals) ✨ | Weekly deals (GNSS Nov 9–15, dev boards Nov 16–22), then 15% off SparkFun Originals Nov 23–30, max $150 off | `BFCM2026` | Nov 30 |  |
 | [Bambu Lab](https://us.store.bambulab.com/) | Black Friday pricing on all printers, no code needed | — | Dec 1 (2:00 AM ET) | 30-day price protection on eligible items, so buying early is low risk. |
 | [Elegoo](https://us.elegoo.com/pages/elegoo-black-friday) | Centauri Carbon 2 Combo $369, Saturn 4 Ultra 16K $399, up to 54% off accessories | — | Dec 1 (3 AM EST) | US prices match Elegoo's Halloween sale, so not a new low. |
+| ~~[Creality](https://store.creality.com/pages/sale)~~ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | 3D printers and accessories. |
+| ~~[RobotShop](https://www.robotshop.com/collections/on-sale)~~ ✨ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | Robotics and electronics parts, kits and tools. |
 
 ## Books
 
@@ -142,8 +142,8 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Geeksoutfit](https://www.geeksoutfit.com/) | multiple codes 10% - 30% off + free gifts | `BF10`<br>`BF20`<br>`BF30` | Nov 29 |  |
 | [Allow Some Deny All](https://shop.allowsomedenyall.com) | 10% off orders of $20–$25; 20% off orders over $25 | — | Dec 31 | Discounts apply automatically at checkout. Free standard shipping on orders over $25; $2 otherwise. Cybersecurity, hacker culture, wardriving, privacy, and biohacking stickers. |
+| ~~[Geeksoutfit](https://www.geeksoutfit.com/)~~ | ~~multiple codes 10% - 30% off + free gifts~~ | ~~`BF10`~~<br>~~`BF20`~~<br>~~`BF30`~~ | Ended Nov 29 |  |
 
 ## Games
 
