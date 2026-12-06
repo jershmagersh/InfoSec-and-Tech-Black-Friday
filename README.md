@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**18 active deals** of 92 listed
+**17 active deals** of 92 listed
 
-_Last updated: Dec 5, 2026 09:15 PST_
+_Last updated: Dec 6, 2026 09:12 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -61,7 +61,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [pwn.guide](https://pwn.guide) | 20% off plans | `BLKFRI20` | Dec 5 | Red |  |
 | [Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS) | Practical TLS: 83% off -- only $50, originally $297 | `BF2026TLS` | Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 | [CloudBreach](https://cloudbreach.io/blackfriday) | 30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419) | `BlackFriday26` | Dec 7 (23:59 EET) | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
 | [Hexordia](https://learn.hexordia.com/s/store) | 35% off Hexordia classes and class vouchers | `26BF35` | Nov 23 – Dec 7 (11:59 PM ET) | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
@@ -93,6 +92,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[TheXero Training Academy](https://training.thexero.co.uk/)~~ | ~~67% off Wireless Operator course~~ | — | Ended Dec 1 | Red |  |
 | ~~[Wireshark Labs](https://wiresharklabs.org/)~~ | ~~Hands-on Wireshark labs with real packet captures: WCA exam prep $199.99 → $99.99, Ranger (real-world cases) $249.99 → $179.99~~ | ~~`PACKETFRIDAY`~~ | Ended Dec 1 | Networking | via [@oripka](https://github.com/oripka) |
 | ~~[8kSec Academy](https://academy.8ksec.io/)~~ | ~~15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR)~~ | ~~`8KSECBLACKFRIDAY`~~ | Ended Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
+| ~~[pwn.guide](https://pwn.guide)~~ | ~~20% off plans~~ | ~~`BLKFRI20`~~ | Ended Dec 5 | Red |  |
 
 ## Practical Labs
 
