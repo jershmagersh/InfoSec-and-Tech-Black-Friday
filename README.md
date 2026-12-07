@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**17 active deals** of 92 listed
+**15 active deals** of 92 listed
 
-_Last updated: Dec 6, 2026 09:12 PST_
+_Last updated: Dec 7, 2026 13:55 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,7 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 | [Scanify](https://scanify.to/pricing?code=BFPRO) | 50% off Pro for 3 months ($10/mo instead of $20) | `BFPRO` | Dec 9 | Blue | Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
 | [ExposureDrift](https://exposuredrift.com) | Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder) | — | Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
@@ -56,12 +55,12 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
 | ~~[Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 | ~~[PortDroid](https://portdroid.net/black-friday-2026/)~~ ✨ | ~~50% off PortDroid Pro~~ | ~~`CYBER_2026`~~ | Ended Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
+| ~~[Akev](https://akev.dev/pricing)~~ | ~~30% off the Pro licence (one-time, $49 → $34.30)~~ | ~~`BLACKFRIDAY`~~ | Ended Dec 6 | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 
 ## Courses & Training
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS) | Practical TLS: 83% off -- only $50, originally $297 | `BF2026TLS` | Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 | [CloudBreach](https://cloudbreach.io/blackfriday) | 30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419) | `BlackFriday26` | Dec 7 (23:59 EET) | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
 | [Hexordia](https://learn.hexordia.com/s/store) | 35% off Hexordia classes and class vouchers | `26BF35` | Nov 23 – Dec 7 (11:59 PM ET) | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
 | [White Knight Labs](https://whiteknightlabs.com/) 💖 | 50% off Certification Courses and 6/12 month Academy Passes | `WKLBLACKFRIDAY26` | Nov 27 – Dec 18 | Red | Offensive focused training and certifications |
@@ -93,6 +92,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Wireshark Labs](https://wiresharklabs.org/)~~ | ~~Hands-on Wireshark labs with real packet captures: WCA exam prep $199.99 → $99.99, Ranger (real-world cases) $249.99 → $179.99~~ | ~~`PACKETFRIDAY`~~ | Ended Dec 1 | Networking | via [@oripka](https://github.com/oripka) |
 | ~~[8kSec Academy](https://academy.8ksec.io/)~~ | ~~15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR)~~ | ~~`8KSECBLACKFRIDAY`~~ | Ended Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
 | ~~[pwn.guide](https://pwn.guide)~~ | ~~20% off plans~~ | ~~`BLKFRI20`~~ | Ended Dec 5 | Red |  |
+| ~~[Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS)~~ | ~~Practical TLS: 83% off -- only $50, originally $297~~ | ~~`BF2026TLS`~~ | Ended Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 
 ## Practical Labs
 
