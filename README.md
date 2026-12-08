@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**15 active deals** of 92 listed
+**11 active deals** of 92 listed
 
-_Last updated: Dec 7, 2026 13:55 PST_
+_Last updated: Dec 8, 2026 12:29 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -61,8 +61,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [CloudBreach](https://cloudbreach.io/blackfriday) | 30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419) | `BlackFriday26` | Dec 7 (23:59 EET) | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
-| [Hexordia](https://learn.hexordia.com/s/store) | 35% off Hexordia classes and class vouchers | `26BF35` | Nov 23 – Dec 7 (11:59 PM ET) | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
 | [White Knight Labs](https://whiteknightlabs.com/) 💖 | 50% off Certification Courses and 6/12 month Academy Passes | `WKLBLACKFRIDAY26` | Nov 27 – Dec 18 | Red | Offensive focused training and certifications |
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red/Blue | Learn One is a year of access to one course plus exam attempts. |
@@ -93,15 +91,17 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[8kSec Academy](https://academy.8ksec.io/)~~ | ~~15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR)~~ | ~~`8KSECBLACKFRIDAY`~~ | Ended Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
 | ~~[pwn.guide](https://pwn.guide)~~ | ~~20% off plans~~ | ~~`BLKFRI20`~~ | Ended Dec 5 | Red |  |
 | ~~[Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS)~~ | ~~Practical TLS: 83% off -- only $50, originally $297~~ | ~~`BF2026TLS`~~ | Ended Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
+| ~~[CloudBreach](https://cloudbreach.io/blackfriday)~~ | ~~30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419)~~ | ~~`BlackFriday26`~~ | Ended Dec 7 | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
+| ~~[Hexordia](https://learn.hexordia.com/s/store)~~ | ~~35% off Hexordia classes and class vouchers~~ | ~~`26BF35`~~ | Ended Dec 7 | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
 
 ## Practical Labs
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | 30% off one-year membership | `2026BF30` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
-| [LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50) | 50% off two-year membership | `2026BF50` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | ~~[GenAI Security Lab](https://genaisecuritylab.com/pricing)~~ | ~~40% off the yearly plan and the 4-Month Pass~~ | ~~`BLACKFRIDAY40`~~ | Ended Nov 30 | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
 | ~~[Iximiuz Labs](https://labs.iximiuz.com/)~~ 💖 | ~~Discounted Lifetime and Annual Subscriptions~~ | — | Ended Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
+| ~~[LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30)~~ | ~~30% off one-year membership~~ | ~~`2026BF30`~~ | Ended Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
+| ~~[LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50)~~ | ~~50% off two-year membership~~ | ~~`2026BF50`~~ | Ended Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 
 ## Hardware
 
