@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**10 active deals** of 92 listed
+**9 active deals** of 92 listed
 
-_Last updated: Dec 10, 2026 17:36 PST_
+_Last updated: Dec 19, 2026 06:14 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -61,7 +61,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [White Knight Labs](https://whiteknightlabs.com/) 💖 | 50% off Certification Courses and 6/12 month Academy Passes | `WKLBLACKFRIDAY26` | Nov 27 – Dec 18 | Red | Offensive focused training and certifications |
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red/Blue | Learn One is a year of access to one course plus exam attempts. |
 | [Antisyphon Training](https://www.antisyphontraining.com/events/category/pay-forward-what-you-can/list/) 💖 | Not a black Friday Sale, but pay what you can on select courses year round | — | Ongoing | Red/Blue/AI | Live courses from the Black Hills InfoSec and others. Pay what you can on select classes, year-round. |
@@ -93,6 +92,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS)~~ | ~~Practical TLS: 83% off -- only $50, originally $297~~ | ~~`BF2026TLS`~~ | Ended Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 | ~~[CloudBreach](https://cloudbreach.io/blackfriday)~~ | ~~30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419)~~ | ~~`BlackFriday26`~~ | Ended Dec 7 | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
 | ~~[Hexordia](https://learn.hexordia.com/s/store)~~ | ~~35% off Hexordia classes and class vouchers~~ | ~~`26BF35`~~ | Ended Dec 7 | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
+| ~~[White Knight Labs](https://whiteknightlabs.com/)~~ 💖 | ~~50% off Certification Courses and 6/12 month Academy Passes~~ | ~~`WKLBLACKFRIDAY26`~~ | Ended Dec 18 | Red | Offensive focused training and certifications |
 
 ## Practical Labs
 
